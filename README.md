@@ -69,29 +69,18 @@
 
 ## Projects
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/Izu83/Widgeter">Widgeter</a></h3>
-      <p>Cozy glass widgets for the Windows desktop: clocks, weather, notes, music and per-monitor brightness, pinned to the wallpaper. 32 widgets, 9 themes, free forever.</p>
-      <sub><b>JavaScript · Electron</b></sub>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/Izu83/Jarvis">Jarvis</a></h3>
-      <p>A voice assistant that lives on your Windows PC. Say “Hey Jarvis” or message it from your iPhone and it opens apps, arranges windows and answers out loud, in English and Bulgarian.</p>
-      <sub><b>Python · Whisper · Claude</b></sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/Izu83/Echo-Fly">Echo Fly</a></h3>
-      <p>A piece of a real fruit fly's brain map, simulated on a computer and driving a virtual fly. Can it dodge walls, find its way and one day use sonar like a bat? A UKTC team project.</p>
-      <sub><b>Python · NumPy · JavaScript</b></sub>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/Izu83/Room-Reconstruction">Room Reconstruction</a></h3>
-      <p>Works backwards from phone recordings of claps to the room itself: reverb time, ceiling height, room size and an interactive 3D view of the reconstructed space.</p>
-      <sub><b>Python · NumPy · SciPy · Three.js</b></sub>
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <a href="https://github.com/Izu83/Widgeter"><img src="./assets/projects/widgeter.png" alt="Widgeter: cozy glass widgets for your Windows desktop" width="100%" /></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/Izu83/Jarvis"><img src="./assets/projects/jarvis.svg" alt="Jarvis: your own assistant for your Windows PC" width="100%" /></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/Izu83/Echo-Fly"><img src="./assets/projects/echo-fly.svg" alt="Echo-Fly: a simulated fruit fly brain and a homemade echolocator" width="100%" /></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/Izu83/Room-Reconstruction"><img src="./assets/projects/room-reconstruction.svg" alt="Room Audio Reconstruction: recreating a room from the sound of a clap" width="100%" /></a>
+</p>
